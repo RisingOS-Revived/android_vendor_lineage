@@ -360,6 +360,7 @@ endif
 
 # SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
+    Sandbox \
     Launcher3QuickStep \
     Settings \
     CarSystemUI \
