@@ -389,7 +389,7 @@ endif
 
 # SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    AxSandbox \
+    Sandbox \
     Launcher3QuickStep \
     Settings \
     SettingsGoogle \
