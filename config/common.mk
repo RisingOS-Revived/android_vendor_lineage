@@ -390,6 +390,7 @@ endif
 # SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     Sandbox \
+    GameSpace \
     Launcher3QuickStep \
     Settings \
     SettingsGoogle \
